@@ -698,3 +698,8 @@ Official tracking ledger for Indian credit card terms, MITC circulars, lounge th
 - **Date**: `2026-11-28T16:40:18+05:30`
 - **Verification Note**: Executed full Vitest audit suite (67/67 passing) and verified Vite production build integrity.
 - **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-11-29 10:24:11] docs(ledger): verify WebP image compression and CDN cache headers for card gallery
+- **Date**: `2026-11-29T10:24:11+05:30`
+- **Verification Note**: Verified immutable Cache-Control headers on /cards/*.webp assets and lazy back-face loading.
+- **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
