@@ -703,3 +703,8 @@ Official tracking ledger for Indian credit card terms, MITC circulars, lounge th
 - **Date**: `2026-11-29T10:24:11+05:30`
 - **Verification Note**: Verified immutable Cache-Control headers on /cards/*.webp assets and lazy back-face loading.
 - **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-11-29 16:18:44] docs(ledger): log Nov 29 SBI Card fuel and transport surcharge radar sync
+- **Date**: `2026-11-29T16:18:44+05:30`
+- **Verification Note**: Recorded Google News + Gemini AI extraction for SBI Card Dec 1 fuel and transport spend fee.
+- **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
