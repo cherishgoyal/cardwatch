@@ -708,3 +708,8 @@ Official tracking ledger for Indian credit card terms, MITC circulars, lounge th
 - **Date**: `2026-11-29T16:18:44+05:30`
 - **Verification Note**: Recorded Google News + Gemini AI extraction for SBI Card Dec 1 fuel and transport spend fee.
 - **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-11-30 11:05:33] docs(ledger): audit HDFC Millennia SmartBuy ₹0.30 CashPoint travel redemption rule
+- **Date**: `2026-11-30T11:05:33+05:30`
+- **Verification Note**: Confirmed SmartBuy flights/hotels redemption at ₹0.30/CP while statement balance stays ₹1.00/CP.
+- **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
