@@ -713,3 +713,8 @@ Official tracking ledger for Indian credit card terms, MITC circulars, lounge th
 - **Date**: `2026-11-30T11:05:33+05:30`
 - **Verification Note**: Confirmed SmartBuy flights/hotels redemption at ₹0.30/CP while statement balance stays ₹1.00/CP.
 - **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-11-30 17:42:19] docs(ledger): verify HDFC Millennia ₹1,00,000 quarterly spend gate for domestic lounge
+- **Date**: `2026-11-30T17:42:19+05:30`
+- **Verification Note**: Audited HDFC circular enforcing ₹1,00,000 calendar-quarter spend threshold for lounge or ₹1,000 voucher.
+- **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
