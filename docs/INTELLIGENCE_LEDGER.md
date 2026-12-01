@@ -728,3 +728,8 @@ Official tracking ledger for Indian credit card terms, MITC circulars, lounge th
 - **Date**: `2026-12-01T12:48:27+05:30`
 - **Verification Note**: Confirmed Dec 1, 2026 effective date for 1% surcharge on fuel and transport transactions above limits.
 - **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-12-01 15:30:52] docs(ledger): audit Amex Platinum Travel ₹70,000 quarterly spend domestic lounge condition
+- **Date**: `2026-12-01T15:30:52+05:30`
+- **Verification Note**: Verified Oct 1, 2026 enforcement requiring ₹70,000 preceding quarter spend for 2 lounge visits.
+- **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
