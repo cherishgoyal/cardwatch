@@ -733,3 +733,8 @@ Official tracking ledger for Indian credit card terms, MITC circulars, lounge th
 - **Date**: `2026-12-01T15:30:52+05:30`
 - **Verification Note**: Verified Oct 1, 2026 enforcement requiring ₹70,000 preceding quarter spend for 2 lounge visits.
 - **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-12-01 18:12:36] docs(ledger): confirm MakeMyTrip ICICI Signature new application closure status
+- **Date**: `2026-12-01T18:12:36+05:30`
+- **Verification Note**: Maintained Discontinued application tag effective Jan 15, 2026 while keeping existing cardholder rules active.
+- **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
