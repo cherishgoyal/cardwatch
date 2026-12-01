@@ -718,3 +718,8 @@ Official tracking ledger for Indian credit card terms, MITC circulars, lounge th
 - **Date**: `2026-11-30T17:42:19+05:30`
 - **Verification Note**: Audited HDFC circular enforcing ₹1,00,000 calendar-quarter spend threshold for lounge or ₹1,000 voucher.
 - **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-12-01 10:15:08] docs(ledger): track Amex Membership Rewards retroactive points clawback alert
+- **Date**: `2026-12-01T10:15:08+05:30`
+- **Verification Note**: Logged Dec 1 radar alert citing Livemint/NDTV Profit report on Amex MR retroactive point adjustments.
+- **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
