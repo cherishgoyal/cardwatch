@@ -723,3 +723,8 @@ Official tracking ledger for Indian credit card terms, MITC circulars, lounge th
 - **Date**: `2026-12-01T10:15:08+05:30`
 - **Verification Note**: Logged Dec 1 radar alert citing Livemint/NDTV Profit report on Amex MR retroactive point adjustments.
 - **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-12-01 12:48:27] docs(ledger): verify Dec 1 enforcement of SBI Card 1% high-value fuel and transport fee
+- **Date**: `2026-12-01T12:48:27+05:30`
+- **Verification Note**: Confirmed Dec 1, 2026 effective date for 1% surcharge on fuel and transport transactions above limits.
+- **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
