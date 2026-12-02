@@ -743,3 +743,8 @@ Official tracking ledger for Indian credit card terms, MITC circulars, lounge th
 - **Date**: `2026-12-02T10:08:19+05:30`
 - **Verification Note**: Captured Dec 2 Live From A Lounge circular covering miles transfer caps and Jan 1, 2027 annual fee hike.
 - **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-12-02 13:22:45] docs(ledger): audit Axis Magnus ₹50,000 three-month spend rule for domestic lounges
+- **Date**: `2026-12-02T13:22:45+05:30`
+- **Verification Note**: Verified ₹50,000 preceding 3-month spend requirement remains active since April 20, 2024.
+- **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
