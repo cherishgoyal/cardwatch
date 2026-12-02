@@ -748,3 +748,8 @@ Official tracking ledger for Indian credit card terms, MITC circulars, lounge th
 - **Date**: `2026-12-02T13:22:45+05:30`
 - **Verification Note**: Verified ₹50,000 preceding 3-month spend requirement remains active since April 20, 2024.
 - **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-12-02 16:05:14] docs(ledger): record Axis Magnus Priority Pass domestic Indian lounge restriction
+- **Date**: `2026-12-02T16:05:14+05:30`
+- **Verification Note**: Confirmed Aug 28, 2026 policy requiring physical Axis Magnus card at domestic Indian lounges.
+- **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
