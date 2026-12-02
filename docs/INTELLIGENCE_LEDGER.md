@@ -753,3 +753,8 @@ Official tracking ledger for Indian credit card terms, MITC circulars, lounge th
 - **Date**: `2026-12-02T16:05:14+05:30`
 - **Verification Note**: Confirmed Aug 28, 2026 policy requiring physical Axis Magnus card at domestic Indian lounges.
 - **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-12-02 19:14:50] docs(ledger): cross-check Axis Atlas EDGE Miles partner transfer limits in card catalog
+- **Date**: `2026-12-02T19:14:50+05:30`
+- **Verification Note**: Audited Accor, Singapore KrisFlyer, and United MileagePlus transfer tier boundaries.
+- **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
