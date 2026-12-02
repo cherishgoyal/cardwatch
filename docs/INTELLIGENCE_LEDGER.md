@@ -738,3 +738,8 @@ Official tracking ledger for Indian credit card terms, MITC circulars, lounge th
 - **Date**: `2026-12-01T18:12:36+05:30`
 - **Verification Note**: Maintained Discontinued application tag effective Jan 15, 2026 while keeping existing cardholder rules active.
 - **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-12-02 10:08:19] docs(ledger): log Axis Magnus for Burgundy ₹40,000 fee and devaluation radar sync
+- **Date**: `2026-12-02T10:08:19+05:30`
+- **Verification Note**: Captured Dec 2 Live From A Lounge circular covering miles transfer caps and Jan 1, 2027 annual fee hike.
+- **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
