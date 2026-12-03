@@ -758,3 +758,8 @@ Official tracking ledger for Indian credit card terms, MITC circulars, lounge th
 - **Date**: `2026-12-02T19:14:50+05:30`
 - **Verification Note**: Audited Accor, Singapore KrisFlyer, and United MileagePlus transfer tier boundaries.
 - **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-12-03 10:34:28] docs(ledger): audit IDFC FIRST Wealth 0% forex markup fee parity since Sep 9, 2026
+- **Date**: `2026-12-03T10:34:28+05:30`
+- **Verification Note**: Verified reduction from 1.5% to 0.0% forex markup while preserving international retail reward accrual.
+- **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
