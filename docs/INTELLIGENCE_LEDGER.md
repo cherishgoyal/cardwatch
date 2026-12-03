@@ -763,3 +763,8 @@ Official tracking ledger for Indian credit card terms, MITC circulars, lounge th
 - **Date**: `2026-12-03T10:34:28+05:30`
 - **Verification Note**: Verified reduction from 1.5% to 0.0% forex markup while preserving international retail reward accrual.
 - **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-12-03 14:19:03] docs(ledger): review IDFC FIRST Select 0% forex markup and international points status
+- **Date**: `2026-12-03T14:19:03+05:30`
+- **Verification Note**: Confirmed 0.0% foreign exchange fee and active international spend points per issuer clarification.
+- **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
