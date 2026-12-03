@@ -768,3 +768,8 @@ Official tracking ledger for Indian credit card terms, MITC circulars, lounge th
 - **Date**: `2026-12-03T14:19:03+05:30`
 - **Verification Note**: Confirmed 0.0% foreign exchange fee and active international spend points per issuer clarification.
 - **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-12-03 17:45:37] docs(ledger): flag unverified IDFC FIRST Wealth airport spa discontinuation claim
+- **Date**: `2026-12-03T17:45:37+05:30`
+- **Verification Note**: Kept Unverified status badge on DreamFolks airport spa sunset claim pending primary issuer PDF.
+- **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
