@@ -773,3 +773,8 @@ Official tracking ledger for Indian credit card terms, MITC circulars, lounge th
 - **Date**: `2026-12-03T17:45:37+05:30`
 - **Verification Note**: Kept Unverified status badge on DreamFolks airport spa sunset claim pending primary issuer PDF.
 - **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-12-04 10:21:16] docs(ledger): verify ICICI Coral Dec 15 INOX movie discount sunset schedule
+- **Date**: `2026-12-04T10:21:16+05:30`
+- **Verification Note**: Marked ICICI Coral 25% INOX benefit as Announced - Not Yet Effective ahead of Dec 15, 2026 removal.
+- **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
