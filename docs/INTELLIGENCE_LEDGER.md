@@ -788,3 +788,8 @@ Official tracking ledger for Indian credit card terms, MITC circulars, lounge th
 - **Date**: `2026-12-04T15:56:09+05:30`
 - **Verification Note**: Audited preceding calendar quarter ₹25,000 spend condition active since April 1, 2026.
 - **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-12-04 18:38:55] docs(ledger): verify ICICI Emeralde Private ₹3 Crore air accident insurance sunset date
+- **Date**: `2026-12-04T18:38:55+05:30`
+- **Verification Note**: Logged Dec 15, 2026 effective deadline for complimentary air accident coverage removal.
+- **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
