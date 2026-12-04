@@ -778,3 +778,8 @@ Official tracking ledger for Indian credit card terms, MITC circulars, lounge th
 - **Date**: `2026-12-04T10:21:16+05:30`
 - **Verification Note**: Marked ICICI Coral 25% INOX benefit as Announced - Not Yet Effective ahead of Dec 15, 2026 removal.
 - **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-12-04 13:11:42] docs(ledger): audit ICICI Rubyx Dec 15 air accident insurance and INOX sunset
+- **Date**: `2026-12-04T13:11:42+05:30`
+- **Verification Note**: Indexed ₹1 Crore air accident insurance and INOX movie perk discontinuation scheduled for Dec 15, 2026.
+- **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
