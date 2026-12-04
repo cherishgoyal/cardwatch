@@ -783,3 +783,8 @@ Official tracking ledger for Indian credit card terms, MITC circulars, lounge th
 - **Date**: `2026-12-04T13:11:42+05:30`
 - **Verification Note**: Indexed ₹1 Crore air accident insurance and INOX movie perk discontinuation scheduled for Dec 15, 2026.
 - **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-12-04 15:56:09] docs(ledger): confirm ICICI Sapphiro BookMyShow BOGO ₹25,000 quarterly spend gate
+- **Date**: `2026-12-04T15:56:09+05:30`
+- **Verification Note**: Audited preceding calendar quarter ₹25,000 spend condition active since April 1, 2026.
+- **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
