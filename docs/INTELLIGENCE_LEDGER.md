@@ -793,3 +793,8 @@ Official tracking ledger for Indian credit card terms, MITC circulars, lounge th
 - **Date**: `2026-12-04T18:38:55+05:30`
 - **Verification Note**: Logged Dec 15, 2026 effective deadline for complimentary air accident coverage removal.
 - **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-12-05 11:29:40] docs(ledger): log Dec 5 HDFC BizBlack Metal 40% tax reward reduction radar sync
+- **Date**: `2026-12-05T11:29:40+05:30`
+- **Verification Note**: Recorded Dec 5 Livemint/Moneycontrol alert for 40% BizBlack Metal tax reward cut effective Dec 21, 2026.
+- **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
