@@ -798,3 +798,8 @@ Official tracking ledger for Indian credit card terms, MITC circulars, lounge th
 - **Date**: `2026-12-05T11:29:40+05:30`
 - **Verification Note**: Recorded Dec 5 Livemint/Moneycontrol alert for 40% BizBlack Metal tax reward cut effective Dec 21, 2026.
 - **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-12-05 17:52:14] docs(ledger): audit ICICI HPCL Super Saver ₹25,000 BookMyShow quarterly spend threshold
+- **Date**: `2026-12-05T17:52:14+05:30`
+- **Verification Note**: Verified 25% up to ₹100 BookMyShow movie offer remains gated by ₹25,000 preceding quarter spend.
+- **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
