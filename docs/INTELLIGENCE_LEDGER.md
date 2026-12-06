@@ -808,3 +808,8 @@ Official tracking ledger for Indian credit card terms, MITC circulars, lounge th
 - **Date**: `2026-12-06T11:12:05+05:30`
 - **Verification Note**: Audited June 1, 2025 exclusions covering fuel, insurance, rent, education, govt, gaming, and railways.
 - **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-12-06 14:44:31] docs(ledger): confirm Kotak PVR INOX in-cinema lounge distinction vs airport lounges
+- **Date**: `2026-12-06T14:44:31+05:30`
+- **Verification Note**: Verified card grants eligible in-cinema lounge entry (F&B chargeable) with zero airport lounge access.
+- **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
