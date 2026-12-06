@@ -813,3 +813,8 @@ Official tracking ledger for Indian credit card terms, MITC circulars, lounge th
 - **Date**: `2026-12-06T14:44:31+05:30`
 - **Verification Note**: Verified card grants eligible in-cinema lounge entry (F&B chargeable) with zero airport lounge access.
 - **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-12-06 18:06:18] docs(ledger): audit Kotak Myntra credit card discontinuation status for new applicants
+- **Date**: `2026-12-06T18:06:18+05:30`
+- **Verification Note**: Confirmed new applications closed July 10, 2025 while existing cardholders retain active accounts.
+- **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
