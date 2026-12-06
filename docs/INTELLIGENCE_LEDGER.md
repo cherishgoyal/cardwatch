@@ -803,3 +803,8 @@ Official tracking ledger for Indian credit card terms, MITC circulars, lounge th
 - **Date**: `2026-12-05T17:52:14+05:30`
 - **Verification Note**: Verified 25% up to ₹100 BookMyShow movie offer remains gated by ₹25,000 preceding quarter spend.
 - **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-12-06 11:12:05] docs(ledger): verify Kotak League Platinum ₹35,000 utility and telecom points cap
+- **Date**: `2026-12-06T11:12:05+05:30`
+- **Verification Note**: Audited June 1, 2025 exclusions covering fuel, insurance, rent, education, govt, gaming, and railways.
+- **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
