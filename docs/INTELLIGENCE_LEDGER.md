@@ -818,3 +818,8 @@ Official tracking ledger for Indian credit card terms, MITC circulars, lounge th
 - **Date**: `2026-12-06T18:06:18+05:30`
 - **Verification Note**: Confirmed new applications closed July 10, 2025 while existing cardholders retain active accounts.
 - **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-12-07 10:19:47] docs(ledger): record Bank of Baroda 33 eligible airport lounge list cap in tracker
+- **Date**: `2026-12-07T10:19:47+05:30`
+- **Verification Note**: Audited Nov 3, 2026 BOBCARD devaluation capping complimentary airport lounge access to 33 locations.
+- **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
