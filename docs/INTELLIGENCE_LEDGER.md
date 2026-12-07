@@ -823,3 +823,8 @@ Official tracking ledger for Indian credit card terms, MITC circulars, lounge th
 - **Date**: `2026-12-07T10:19:47+05:30`
 - **Verification Note**: Audited Nov 3, 2026 BOBCARD devaluation capping complimentary airport lounge access to 33 locations.
 - **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-12-07 12:51:23] docs(ledger): verify slice UPI Credit Card lifetime-free ₹0 fee and MITC terms
+- **Date**: `2026-12-07T12:51:23+05:30`
+- **Verification Note**: Confirmed ₹0 joining and annual fees with 0% forex markup for Slice Small Finance Bank slice card.
+- **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
