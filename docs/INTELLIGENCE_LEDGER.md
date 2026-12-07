@@ -828,3 +828,8 @@ Official tracking ledger for Indian credit card terms, MITC circulars, lounge th
 - **Date**: `2026-12-07T12:51:23+05:30`
 - **Verification Note**: Confirmed ₹0 joining and annual fees with 0% forex markup for Slice Small Finance Bank slice card.
 - **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-12-07 15:37:58] docs(ledger): audit slice UPI Credit Card 3-month no-cost split and Spark deals
+- **Date**: `2026-12-07T15:37:58+05:30`
+- **Verification Note**: Verified slice in 3 installment option and weekly slice Spark instant cashback perks in registry.
+- **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
