@@ -833,3 +833,8 @@ Official tracking ledger for Indian credit card terms, MITC circulars, lounge th
 - **Date**: `2026-12-07T15:37:58+05:30`
 - **Verification Note**: Verified slice in 3 installment option and weekly slice Spark instant cashback perks in registry.
 - **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-12-07 18:24:11] docs(ledger): document slice UPI excluded MCC caps and 2.5% bank transfer fee
+- **Date**: `2026-12-07T18:24:11+05:30`
+- **Verification Note**: Indexed 3.5%/month finance charges and 2.5% (min ₹25) bank transfer fee per official pricing schedule.
+- **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
