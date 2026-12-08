@@ -848,3 +848,8 @@ Official tracking ledger for Indian credit card terms, MITC circulars, lounge th
 - **Date**: `2026-12-08T14:09:50+05:30`
 - **Verification Note**: Audited Sept 10, 2026 circular granting 10,000 bonus MR points on reaching ₹4 Lakhs spend.
 - **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-12-08 17:33:27] docs(ledger): verify CardWatch Admin Hub snapshot rollback and changelog integrity
+- **Date**: `2026-12-08T17:33:27+05:30`
+- **Verification Note**: Checked Admin Vault change ledger history and accuracy audit score thresholds across 49 cards.
+- **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
