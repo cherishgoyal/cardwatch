@@ -843,3 +843,8 @@ Official tracking ledger for Indian credit card terms, MITC circulars, lounge th
 - **Date**: `2026-12-08T10:42:15+05:30`
 - **Verification Note**: Confirmed 0 airport lounges and 4 quarterly railway lounges gated by ₹20,000 monthly spend.
 - **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-12-08 14:09:50] docs(ledger): review Amex Platinum Travel ₹4,00,000 annual milestone reward split
+- **Date**: `2026-12-08T14:09:50+05:30`
+- **Verification Note**: Audited Sept 10, 2026 circular granting 10,000 bonus MR points on reaching ₹4 Lakhs spend.
+- **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
