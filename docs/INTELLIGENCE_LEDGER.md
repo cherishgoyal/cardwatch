@@ -838,3 +838,8 @@ Official tracking ledger for Indian credit card terms, MITC circulars, lounge th
 - **Date**: `2026-12-07T18:24:11+05:30`
 - **Verification Note**: Indexed 3.5%/month finance charges and 2.5% (min ₹25) bank transfer fee per official pricing schedule.
 - **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-12-08 10:42:15] docs(ledger): audit IDFC FIRST Millennia railway lounge vs airport lounge rules
+- **Date**: `2026-12-08T10:42:15+05:30`
+- **Verification Note**: Confirmed 0 airport lounges and 4 quarterly railway lounges gated by ₹20,000 monthly spend.
+- **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
