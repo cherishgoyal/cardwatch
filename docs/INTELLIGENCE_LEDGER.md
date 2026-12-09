@@ -863,3 +863,8 @@ Official tracking ledger for Indian credit card terms, MITC circulars, lounge th
 - **Date**: `2026-12-09T13:28:42+05:30`
 - **Verification Note**: Aligned Dec 15, 2026 countdown timelines between benefitAudits.ts and live radar timeline.
 - **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-12-09 16:14:06] docs(ledger): verify SBI Card Cashback wallet load MCC exclusion accuracy
+- **Date**: `2026-12-09T16:14:06+05:30`
+- **Verification Note**: Confirmed digital wallet loading remains excluded from 5% online cashback calculation.
+- **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
