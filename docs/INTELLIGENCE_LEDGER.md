@@ -868,3 +868,8 @@ Official tracking ledger for Indian credit card terms, MITC circulars, lounge th
 - **Date**: `2026-12-09T16:14:06+05:30`
 - **Verification Note**: Confirmed digital wallet loading remains excluded from 5% online cashback calculation.
 - **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-12-09 18:55:31] docs(ledger): audit Travel Intent zero-forex card matrix (Scapia, IDFC Wealth, slice)
+- **Date**: `2026-12-09T18:55:31+05:30`
+- **Verification Note**: Verified 0% forex comparison cards render complete markup and reward parity details.
+- **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
