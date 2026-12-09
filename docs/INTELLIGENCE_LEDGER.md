@@ -858,3 +858,8 @@ Official tracking ledger for Indian credit card terms, MITC circulars, lounge th
 - **Date**: `2026-12-09T10:05:19+05:30`
 - **Verification Note**: Logged Dec 9 Economic Times circular sync noting replacement fee hikes and benefit removals.
 - **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-12-09 13:28:42] docs(ledger): cross-check ICICI Dec 15 upcoming benefit removals across Coral and Rubyx
+- **Date**: `2026-12-09T13:28:42+05:30`
+- **Verification Note**: Aligned Dec 15, 2026 countdown timelines between benefitAudits.ts and live radar timeline.
+- **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
