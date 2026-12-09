@@ -853,3 +853,8 @@ Official tracking ledger for Indian credit card terms, MITC circulars, lounge th
 - **Date**: `2026-12-08T17:33:27+05:30`
 - **Verification Note**: Checked Admin Vault change ledger history and accuracy audit score thresholds across 49 cards.
 - **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-12-09 10:05:19] docs(ledger): record Dec 9 ICICI Bank portfolio fee revision radar sync
+- **Date**: `2026-12-09T10:05:19+05:30`
+- **Verification Note**: Logged Dec 9 Economic Times circular sync noting replacement fee hikes and benefit removals.
+- **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
