@@ -873,3 +873,8 @@ Official tracking ledger for Indian credit card terms, MITC circulars, lounge th
 - **Date**: `2026-12-09T18:55:31+05:30`
 - **Verification Note**: Verified 0% forex comparison cards render complete markup and reward parity details.
 - **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-12-10 10:47:12] docs(ledger): review HDFC BizBlack Metal Dec 21 tax payment reward deadline
+- **Date**: `2026-12-10T10:47:12+05:30`
+- **Verification Note**: Confirmed active warning badge for impending 40% tax reward cut effective Dec 21, 2026.
+- **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
