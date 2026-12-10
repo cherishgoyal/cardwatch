@@ -883,3 +883,8 @@ Official tracking ledger for Indian credit card terms, MITC circulars, lounge th
 - **Date**: `2026-12-10T14:15:38+05:30`
 - **Verification Note**: Checked critical severity display for ₹40,000 annual fee increase synced from radar feed.
 - **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-12-10 17:49:20] docs(ledger): check Supabase auth verification and password reset flow boundaries
+- **Date**: `2026-12-10T17:49:20+05:30`
+- **Verification Note**: Audited client-side password strength rules and auth redirect callback paths.
+- **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
