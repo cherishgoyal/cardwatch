@@ -878,3 +878,8 @@ Official tracking ledger for Indian credit card terms, MITC circulars, lounge th
 - **Date**: `2026-12-10T10:47:12+05:30`
 - **Verification Note**: Confirmed active warning badge for impending 40% tax reward cut effective Dec 21, 2026.
 - **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-12-10 14:15:38] docs(ledger): verify Axis Magnus Burgundy Jan 1, 2027 annual fee escalation alert
+- **Date**: `2026-12-10T14:15:38+05:30`
+- **Verification Note**: Checked critical severity display for ₹40,000 annual fee increase synced from radar feed.
+- **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
