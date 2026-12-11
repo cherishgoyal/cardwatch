@@ -903,3 +903,8 @@ Official tracking ledger for Indian credit card terms, MITC circulars, lounge th
 - **Date**: `2026-12-11T15:36:45+05:30`
 - **Verification Note**: Confirmed Retina WebP assets load via hover prefetch and immutable CDN headers.
 - **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-12-11 18:19:53] docs(ledger): review ICICI Bank MakeMyTrip Signature archived issuance metadata
+- **Date**: `2026-12-11T18:19:53+05:30`
+- **Verification Note**: Validated existing-cardholder maintenance notes remain searchable in CardWatch catalog.
+- **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
