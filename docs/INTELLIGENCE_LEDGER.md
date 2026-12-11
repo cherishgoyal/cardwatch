@@ -898,3 +898,8 @@ Official tracking ledger for Indian credit card terms, MITC circulars, lounge th
 - **Date**: `2026-12-11T12:58:04+05:30`
 - **Verification Note**: Tested issuer and card aliases including super slicer, monies, and Magnus Burgundy queries.
 - **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-12-11 15:36:45] docs(ledger): inspect WebP card artwork sizing and responsive 3D tilt performance
+- **Date**: `2026-12-11T15:36:45+05:30`
+- **Verification Note**: Confirmed Retina WebP assets load via hover prefetch and immutable CDN headers.
+- **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
