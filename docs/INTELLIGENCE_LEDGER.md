@@ -888,3 +888,8 @@ Official tracking ledger for Indian credit card terms, MITC circulars, lounge th
 - **Date**: `2026-12-10T17:49:20+05:30`
 - **Verification Note**: Audited client-side password strength rules and auth redirect callback paths.
 - **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-12-11 10:11:29] docs(ledger): audit Google News RSS + Gemini fallback circular deduplication
+- **Date**: `2026-12-11T10:11:29+05:30`
+- **Verification Note**: Verified normalized circular title keys prevent duplicate entries across scheduled sync runs.
+- **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
