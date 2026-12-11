@@ -893,3 +893,8 @@ Official tracking ledger for Indian credit card terms, MITC circulars, lounge th
 - **Date**: `2026-12-11T10:11:29+05:30`
 - **Verification Note**: Verified normalized circular title keys prevent duplicate entries across scheduled sync runs.
 - **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-12-11 12:58:04] docs(ledger): verify CardWatch AI deterministic alias matching across 49 issuers
+- **Date**: `2026-12-11T12:58:04+05:30`
+- **Verification Note**: Tested issuer and card aliases including super slicer, monies, and Magnus Burgundy queries.
+- **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
