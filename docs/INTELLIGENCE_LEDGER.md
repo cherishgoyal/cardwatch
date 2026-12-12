@@ -918,3 +918,8 @@ Official tracking ledger for Indian credit card terms, MITC circulars, lounge th
 - **Date**: `2026-12-12T13:07:41+05:30`
 - **Verification Note**: Confirmed tooltip clarity distinguishing ₹0.30 travel portal value from ₹1.00 statement credit.
 - **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-12-12 15:52:09] docs(ledger): verify CardBenefitAuditRecord sourceType taxonomy consistency
+- **Date**: `2026-12-12T15:52:09+05:30`
+- **Verification Note**: Checked Issuer Circular, MITC, and Unconfirmed Claim badges across CARD_BENEFIT_AUDITS.
+- **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
