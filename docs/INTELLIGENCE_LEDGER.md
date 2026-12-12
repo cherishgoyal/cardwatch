@@ -913,3 +913,8 @@ Official tracking ledger for Indian credit card terms, MITC circulars, lounge th
 - **Date**: `2026-12-12T10:23:17+05:30`
 - **Verification Note**: Verified Coral, Rubyx, and Emeralde Private upcoming-change status markers ahead of Dec 15.
 - **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-12-12 13:07:41] docs(ledger): audit HDFC Bank Millennia SmartBuy vs Statement Credit CashPoint gap
+- **Date**: `2026-12-12T13:07:41+05:30`
+- **Verification Note**: Confirmed tooltip clarity distinguishing ₹0.30 travel portal value from ₹1.00 statement credit.
+- **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
