@@ -908,3 +908,8 @@ Official tracking ledger for Indian credit card terms, MITC circulars, lounge th
 - **Date**: `2026-12-11T18:19:53+05:30`
 - **Verification Note**: Validated existing-cardholder maintenance notes remain searchable in CardWatch catalog.
 - **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-12-12 10:23:17] docs(ledger): pre-check Dec 15 ICICI INOX and air accident insurance transition flags
+- **Date**: `2026-12-12T10:23:17+05:30`
+- **Verification Note**: Verified Coral, Rubyx, and Emeralde Private upcoming-change status markers ahead of Dec 15.
+- **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
