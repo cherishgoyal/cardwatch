@@ -1,6 +1,23 @@
 [
   {
     "cardId": "general-banking",
+    "cardName": "SBI, ICICI, HDFC, RBL Credit Cards",
+    "bank": "Multiple Banks",
+    "date": "Nov 30, 2026",
+    "announcedDate": "Nov 30, 2026",
+    "deadline": "Dec 01, 2026",
+    "type": "devaluation",
+    "title": "December 2026 Credit Card Rule Revisions",
+    "summary": "Major banks including SBI, ICICI, HDFC, and RBL have implemented revisions to their credit card fee structures, reward point programs, and complimentary benefits starting December 2026.",
+    "oldValue": "Previous fee and benefit structures",
+    "newValue": "Revised fee structures, reward rates, and benefit eligibility",
+    "officialRef": "Livemint / CNBC TV18",
+    "severity": "high",
+    "syncedAt": "2026-12-13T11:26:38.135Z",
+    "source": "Google News + Gemini AI"
+  },
+  {
+    "cardId": "general-banking",
     "cardName": "ICICI Bank Credit Cards",
     "bank": "ICICI Bank",
     "date": "Nov 12, 2026",
