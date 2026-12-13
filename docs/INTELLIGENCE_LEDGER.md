@@ -928,3 +928,8 @@ Official tracking ledger for Indian credit card terms, MITC circulars, lounge th
 - **Date**: `2026-12-12T18:31:44+05:30`
 - **Verification Note**: Verified zero missing MITC audit metadata or broken card artwork paths in card registry.
 - **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
+
+### [2026-12-13 09:42:15] docs(ledger): verify full December bank circular archive against live-devaluations.json
+- **Date**: `2026-12-13T09:42:15+05:30`
+- **Verification Note**: Audited synced Dec 1–9 circulars (Amex MR, Axis Magnus Burgundy, HDFC BizBlack, ICICI Bank).
+- **Audited By**: Cherish Goyal (`cherishgoyal754@gmail.com`)
