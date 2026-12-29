@@ -11,7 +11,7 @@
 > Track real-time credit card devaluations, quarterly lounge spend quotas, reward rate adjustments, compare cards side-by-side, and optimize reward points across India's top credit cards.
 
 🌐 **Live Demo:** [https://credit-blue.vercel.app](https://credit-blue.vercel.app)  
-📁 **GitHub Repository:** [https://github.com/cherishgoyal754-eng/cardwatch](https://github.com/cherishgoyal754-eng/cardwatch)
+📁 **GitHub Repository:** [https://github.com/cherishgoyal/cardwatch](https://github.com/cherishgoyal/cardwatch)
 
 ---
 
@@ -98,7 +98,7 @@ credit/
 
 1. **Clone the repository:**
    ```bash
-   git clone https://github.com/cherishgoyal754-eng/cardwatch.git
+   git clone https://github.com/cherishgoyal/cardwatch.git
    cd cardwatch
    ```
 
@@ -123,6 +123,16 @@ credit/
    ```bash
    npm run build
    ```
+
+---
+
+## Running Tests
+
+Run the automated test suite:
+
+```bash
+npm test
+```
 
 ---
 
